@@ -1,1 +1,1 @@
-Welcome to the additional-utilitles wiki!
+ここは、このデータパックについての解説や、導入方法、細かい数値などを置いておく忘備録的な場所。
